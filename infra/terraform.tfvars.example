@@ -1,0 +1,10 @@
+# Copiar este archivo como terraform.tfvars y llenar los valores.
+# terraform.tfvars NO se sube a GitHub (está en .gitignore).
+
+github_repo = "bsanchez64/final-nube"
+dominio     = "cheesecake.lat"
+subdominio  = "nube"
+usar_https  = true
+
+# Si ejecutan Terraform desde Linux o Mac (con PowerShell 7 instalado):
+# shell = ["pwsh", "-NoProfile", "-Command"]
